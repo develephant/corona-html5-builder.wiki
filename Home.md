@@ -1,3 +1,2 @@
-index.html styling
-
+__Random notes on Corona HTML5 building__
 
